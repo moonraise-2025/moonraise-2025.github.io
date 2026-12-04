@@ -1,9 +1,11 @@
 {
-  "comment": "Tilezen remote config (read by the app on launch, cached; any field of RcParams in WordTile/Assets/Scripts/Core/Analytics.cs). Thank-you card pilot: tasks 2716. Set thanks_coins to 0 at once if AdMob flags the card.",
+  "comment": "Tilezen remote config (read by the app on launch, cached; any field of RcParams in WordTile/Assets/Scripts/Core/Analytics.cs). Thank-you card pilot: tasks 2716. Set thanks_coins to 0 at once if AdMob flags the card. iap_android false until the app moves off the BringNext LLC Play merchant (Hung 04/12).",
   "thanks_enabled": true,
   "thanks_coins": 10,
   "thanks_every_n": 3,
   "thanks_daily_cap": 3,
   "thanks_pilot_pct": 50,
-  "notif_holdout_pct": 10
+  "notif_holdout_pct": 10,
+  "iap_android": false,
+  "iap_ios": true
 }
