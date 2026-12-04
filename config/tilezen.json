@@ -1,0 +1,9 @@
+{
+  "comment": "Tilezen remote config (read by the app on launch, cached; any field of RcParams in WordTile/Assets/Scripts/Core/Analytics.cs). Thank-you card pilot: tasks 2716. Set thanks_coins to 0 at once if AdMob flags the card.",
+  "thanks_enabled": true,
+  "thanks_coins": 10,
+  "thanks_every_n": 3,
+  "thanks_daily_cap": 3,
+  "thanks_pilot_pct": 50,
+  "notif_holdout_pct": 10
+}
